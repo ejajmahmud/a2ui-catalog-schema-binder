@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2ui-catalog-schema-binder"
+version = "0.1.0"
+description = "Validates and binds declarative A2UI JSON surface and component payloads against a client catalog.json registry with JSON Pointer bindings and tree limits"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+a2ui-catalog-schema-binder = "a2ui_catalog_schema_binder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["a2ui_catalog_schema_binder*"]
